@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # ⬡ Distributed Banking System
 
@@ -133,8 +133,8 @@ javac -version
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/DistributedBank.git
-cd DistributedBank
+git clone https://github.com/Purv007/banking-distributed.git
+cd banking-distributed
 ```
 
 ### 2. Compile
@@ -225,8 +225,7 @@ This system uses **fixed RMI export ports** (instead of random ephemeral ports),
 5. **On the server**, enter your ZeroTier IP in the "Hostname / IP" field before starting.
 6. **On clients**, add the server's ZeroTier IP to the server list and connect.
 
-> [!TIP]
-> You can add multiple server IPs to a single client for redundancy. If the primary server goes down, the client will automatically failover to the next reachable server in the list.
+> **💡 Tip:** You can add multiple server IPs to a single client for redundancy. If the primary server goes down, the client will automatically failover to the next reachable server in the list.
 
 ---
 
@@ -266,8 +265,7 @@ DistributedBank/
 | `1202` | TransactionService1 | TCP | Banking operations (load-balanced node 1) |
 | `1203` | TransactionService2 | TCP | Banking operations (load-balanced node 2) |
 
-> [!IMPORTANT]
-> All five ports must be open in your firewall for remote clients to connect successfully.
+> **⚠️ Important:** All five ports must be open in your firewall for remote clients to connect successfully.
 
 ---
 
@@ -308,4 +306,3 @@ This project is available under the [MIT License](LICENSE).
 **Built with ☕ Java RMI · Swing · Distributed Systems**
 
 </div>
-]]>
